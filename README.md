@@ -33,6 +33,7 @@ agent-skills/
 │       ├── minimax-video/
 │       ├── nxtpath-minimax-video/
 │       ├── nxtpath-video/
+│       ├── pixel-sprite-reconstruction/
 │       ├── requirements-discovery/
 │       ├── seedance-video/
 │       └── tripo-model/

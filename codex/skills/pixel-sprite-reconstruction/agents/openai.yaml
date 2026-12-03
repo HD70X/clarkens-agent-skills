@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素素材重建与清稿"
+  short_description: "测量参考图的像素网格，在 Aseprite 重建并验收角色精灵与分层景物"
+  default_prompt: "使用 $pixel-sprite-reconstruction，依据现有像素风格包和素材参考，在 Aseprite 完成原生像素清稿与导出核验。"

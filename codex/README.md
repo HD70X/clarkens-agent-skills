@@ -16,6 +16,7 @@
 | [minimax-video](skills/minimax-video/SKILL.md) | 通过 MiniMax 官方 H3 生成视频，支持图片/视频/音频参考及跨对话续查下载 |
 | [nxtpath-minimax-video](skills/nxtpath-minimax-video/SKILL.md) | 通过哪都通 MiniMax H3 生成视频，支持首尾帧、参考图和跨对话续查下载 |
 | [nxtpath-video](skills/nxtpath-video/SKILL.md) | 通过哪都通 Seedance 2.5 从参考图生成视频，保留任务并跨对话续查下载 |
+| [pixel-sprite-reconstruction](skills/pixel-sprite-reconstruction/SKILL.md) | 按已有像素风格包测量网格，在 Aseprite 重建和验收原生精灵与分层景物 |
 | [requirements-discovery](skills/requirements-discovery/SKILL.md) | 澄清需求、审查缺口并形成可验证要求 |
 | [seedance-video](skills/seedance-video/SKILL.md) | 通过火山方舟或 BytePlus 官方 API 生成 Seedance 视频，支持首尾帧、多模态参考及续查下载 |
 | [tripo-model](skills/tripo-model/SKILL.md) | 默认 CN，通过 Tripo 生成、处理、续查与下载三维模型，私有凭据由本机配置引用 |
