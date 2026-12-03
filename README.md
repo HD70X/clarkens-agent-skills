@@ -17,7 +17,9 @@ agent-skills/
 │       ├── minimax-video/
 │       ├── nxtpath-minimax-video/
 │       ├── nxtpath-video/
+│       ├── pixel-sprite-reconstruction/
 │       ├── product-design-interrogator/
+│       ├── project-repo-layout/
 │       ├── requirements-discovery/
 │       └── tripo-model/
 ├── codex/
@@ -34,6 +36,7 @@ agent-skills/
 │       ├── nxtpath-minimax-video/
 │       ├── nxtpath-video/
 │       ├── pixel-sprite-reconstruction/
+│       ├── project-repo-layout/
 │       ├── requirements-discovery/
 │       ├── seedance-video/
 │       └── tripo-model/
@@ -102,6 +105,8 @@ Claude 版 [requirements-discovery](claude/skills/requirements-discovery/) 与 [
 Claude Code 版 [minimax-video](claude/skills/minimax-video/)、[seedance-video](claude/skills/seedance-video/) 和 [tripo-model](claude/skills/tripo-model/) 的脚本、参考资料和离线测试与 Codex 版一致，SKILL.md 按 Claude Code 的 `${CLAUDE_SKILL_DIR}`、Bash 后台等待和抽帧审片方式改写。修改共享脚本时同步检查 Codex、DSH 与 Claude 三份副本。
 
 [DSH 版](dsh/README.md) 已收录 design-interrogator、product-design-interrogator、requirements-discovery、iterative-development、minimax-video、seedance-video 和 tripo-model。媒体与 3D skill 的 Python 客户端与 Codex 版同源，执行指令按 DSH 的工具与等待机制改写；DSH 版 iterative-development 的验收参考和 `run_control.py` 与其它平台共享，协作与调度部分改为使用 goal 自动续轮、subagent、后台 job 和 schedule。DSH 暂不移植依赖内置生图能力的 art 系列，Office 文档能力由 DSH 内置 skill 提供。
+
+[Codex 版 pixel-sprite-reconstruction](codex/skills/pixel-sprite-reconstruction/) 与 [Antigravity 版 pixel-sprite-reconstruction](antigravity/skills/pixel-sprite-reconstruction/) 共享 `grid_probe.py` 与 `verify_pixels.py`，其中 Antigravity 版适配了 `read_file` 视觉核验、`python3` 与 macOS Aseprite CLI 路径。修改共享脚本时需核对两份副本同步。
 
 ## 维护规则
 

@@ -1,0 +1,15 @@
+# 本地候选稿、过程文件和构建包
+/tmp/
+
+# 系统生成的文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 本地环境配置
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+{{HOST_IGNORE_BLOCK}}

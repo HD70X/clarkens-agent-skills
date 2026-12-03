@@ -1,0 +1,26 @@
+# 本地临时沙盒（生成候选、AI 调试草稿/截图、本地构建包）
+/tmp/
+
+# 操作系统与编辑器文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# 本地环境变量与私有凭据
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 外部参考中的超大媒体（按需取消注释，大文件仅留本机或网盘）
+# /references/**/*.mp4
+# /references/**/*.mov
+# /references/**/*.zip
+
+{{HOST_IGNORE_BLOCK}}

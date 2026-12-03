@@ -1,0 +1,25 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_SUMMARY}}
+
+## 目录结构
+
+```text
+.
+├── AGENTS.md           # AI 协作边界、目录分工与禁令约定
+├── {{HOST_ENTRY_TREE}}
+├── assets/             # 自有真值库：可编辑母版、定稿素材、画风包、CREDITS.md 授权记录
+├── docs/               # 设计文档、架构决策与当前进度 (docs/now.md)
+├── tools/              # 自动化管线：转换、资源同步与检查脚本
+├── references/         # 外部只读参考：Moodboard、竞品拆解、技术资料（不参与构建）
+└── tmp/                # 本地临时沙盒（Git 忽略）：candidates/、scratch/、builds/
+```
+
+## 快速开始
+
+{{QUICKSTART}}
+
+## 协作与维护约定
+
+- **AI 协作规则**：见 [AGENTS.md](AGENTS.md)
+- **当前进度与下一步**：见 [docs/now.md](docs/now.md)

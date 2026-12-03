@@ -1,0 +1,3 @@
+interface:
+  display_name: "创建轻量项目仓库"
+  short_description: "按工程类型搭建轻量单仓目录，生成 Git 基础文件及跨 AI 工具协作入口。"

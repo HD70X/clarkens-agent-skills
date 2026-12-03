@@ -1,0 +1,9 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_SUMMARY}}
+
+## 开始开发
+
+{{QUICKSTART}}
+
+协作约定见 [AGENTS.md](AGENTS.md)，当前目标和下一步见 [docs/now.md](docs/now.md)。
